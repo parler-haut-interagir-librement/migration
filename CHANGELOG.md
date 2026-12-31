@@ -6,6 +6,13 @@ All notable changes to `phil/migration` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.3-alpha - 2026-12-31
+
+### Fixed
+
+- A message that a transport refuses no longer loses the next ones of its channel: `Announcer` goes on, and logs one error
+  per channel, with how many messages are missing, out of how many, and why.
+
 ## 0.1.2-alpha - 2026-12-29
 
 ### Changed
